@@ -1,3 +1,324 @@
 <resources>
     <string name="app_name">AgroPulse</string>
+    <string name="title_workspace">Кабинет агронома</string>
+
+    <!-- Login -->
+    <string name="login_hero_description">Мобильный контур агронома для наблюдений, погодного контекста и прогноза урожайности.</string>
+    <string name="login_today_at_hand">Сегодня под рукой</string>
+    <string name="login_feature_fields">• Поля и культуры</string>
+    <string name="login_feature_observations">• Полевые наблюдения</string>
+    <string name="login_feature_forecasts">• Погодная сводка и прогноз</string>
+    <string name="login_title">Вход в кабинет агронома</string>
+    <string name="login_subtitle">Авторизуйтесь, чтобы открыть свои поля, последние наблюдения и прогнозы.</string>
+    <string name="login_field_login">Логин</string>
+    <string name="login_field_password">Пароль</string>
+    <string name="login_open_workspace">Открыть рабочий кабинет</string>
+    <string name="login_password_help">Нужен новый пароль?</string>
+    <string name="login_role_label">Роль пользователя</string>
+    <string name="login_role_value">Агроном</string>
+    <string name="login_title_mobile">Вход в систему</string>
+    <string name="login_hint_email">Email</string>
+    <string name="login_btn">Войти</string>
+    <string name="login_forgot_password">Забыли пароль?</string>
+    <string name="login_error_invalid">Неверный email или пароль</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_chip_moisture">Влага 63%</string>
+    <string name="dashboard_chip_yield">4.2 т/га</string>
+    <string name="dashboard_shift_label">Смена агронома</string>
+    <string name="dashboard_logout">Выйти</string>
+    <string name="dashboard_section_fields">Мои поля</string>
+    <string name="dashboard_weather_title">Погодный контекст</string>
+    <string name="dashboard_weather_region">Поле №12 • Курская область</string>
+    <string name="dashboard_weather_main">18°C • влажность 63%</string>
+    <string name="dashboard_weather_extra">Осадки: 4 мм • Ветер: 5 м/с • Контекст на 7 дней стабилен</string>
+    <string name="dashboard_section_forecasts">Последние прогнозы</string>
+    <string name="dashboard_section_observations">Последние наблюдения</string>
+    <string name="forecast_date_yield">%1$s • %2$s</string>
+    <string name="dashboard_top_title">Главное меню</string>
+    <string name="dashboard_user_name">Абдушаев Д. А.</string>
+    <string name="dashboard_user_role">Агроном</string>
+    <string name="dashboard_panel_title">Панель управления</string>
+    <string name="dashboard_panel_subtitle">Обзор состояния полей, погодных условий и последних прогнозов урожайности.</string>
+    <string name="dashboard_greeting">Добро пожаловать, %1$s</string>
+    <string name="dashboard_user_full_name">Даниил Абдушаев</string>
+    <string name="dashboard_quick_actions_title">Быстрые действия</string>
+
+    <!-- Side navigation -->
+    <string name="nav_main">01   Главное меню</string>
+    <string name="nav_fields">02   Поля</string>
+    <string name="nav_crops">03   Культуры</string>
+    <string name="nav_observations">04   Наблюдения</string>
+    <string name="nav_weather">05   Метеоданные</string>
+    <string name="nav_forecast">06   Прогноз</string>
+    <string name="nav_reports">07   Отчёты</string>
+    <string name="nav_profile">08   Профиль</string>
+    <string name="sync_title">Синхронизация</string>
+    <string name="sync_status">Метеосервис подключён</string>
+
+    <!-- KPI -->
+    <string name="kpi_fields_label">Активные поля</string>
+    <string name="kpi_fields_value">18</string>
+    <string name="kpi_fields_hint">+2 поля за сезон</string>
+    <string name="kpi_crops_label">Культуры</string>
+    <string name="kpi_crops_value">7</string>
+    <string name="kpi_crops_hint">основные культуры</string>
+    <string name="kpi_forecasts_label">Прогнозы</string>
+    <string name="kpi_forecasts_value">42</string>
+    <string name="kpi_forecasts_hint">за текущий год</string>
+    <string name="kpi_risk_label">Средний риск</string>
+    <string name="kpi_risk_value">12%</string>
+    <string name="kpi_risk_hint">по погодным факторам</string>
+    <string name="forecast_new">Новый прогноз</string>
+
+    <!-- Quick actions -->
+    <string name="quick_action_fields">Поля</string>
+    <string name="quick_action_crops">Культуры</string>
+    <string name="quick_action_forecast">Прогноз</string>
+    <string name="quick_action_reports">Отчёты</string>
+
+    <!-- Weather -->
+    <string name="weather_section_title">Погода</string>
+    <string name="weather_location">Курская обл.</string>
+    <string name="weather_temp">22°C</string>
+    <string name="weather_desc">Переменная облачность</string>
+    <string name="weather_precip_label">Осадки</string>
+    <string name="weather_precip_value">2 мм</string>
+    <string name="weather_precip_period">за 24 ч</string>
+    <string name="weather_humidity_label">Влажность</string>
+    <string name="weather_humidity_value">68%</string>
+    <string name="weather_humidity_hint">отн. влажность</string>
+
+    <!-- Last forecast -->
+    <string name="last_forecast_section_title">Последний прогноз</string>
+    <string name="last_forecast_field">Поле №12</string>
+    <string name="last_forecast_crop_label">Культура</string>
+    <string name="last_forecast_crop_value">Кукуруза</string>
+    <string name="last_forecast_yield_label">Прогнозируемая урожайность</string>
+    <string name="last_forecast_yield">8.2 т/га</string>
+    <string name="last_forecast_delta">+10% к прошлому году</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_bottom_home">Главная</string>
+    <string name="nav_bottom_fields">Поля</string>
+    <string name="nav_bottom_forecast">Прогнозы</string>
+    <string name="nav_bottom_profile">Профиль</string>
+    <string name="nav_bottom_users">Пользователи</string>
+    <string name="nav_bottom_audit">Журнал</string>
+
+    <!-- Profile screen -->
+    <string name="profile_screen_title">Профиль</string>
+    <string name="profile_user_name">Даниил Абдушаев</string>
+    <string name="profile_user_email">d.abdushaev@agropulse.ru</string>
+    <string name="profile_role_agronomist">Агроном</string>
+    <string name="profile_role_admin">Администратор</string>
+    <string name="profile_personal_data_title">Личные данные</string>
+    <string name="profile_change_password_title">Смена пароля</string>
+    <string name="profile_old_password_hint">Старый пароль</string>
+    <string name="profile_new_password_hint">Новый пароль</string>
+    <string name="profile_confirm_password_hint">Подтверждение пароля</string>
+    <string name="profile_change_password_btn">Сменить пароль</string>
+    <string name="profile_success_message">Пароль успешно изменён</string>
+
+    <!-- Users screen -->
+    <string name="users_screen_title">Пользователи</string>
+    <string name="users_admin_label">Админ</string>
+    <string name="users_search_hint">Поиск по email или имени</string>
+    <string name="users_filter_all">Все</string>
+    <string name="users_filter_agronomist">Агроном</string>
+    <string name="users_filter_admin">Администратор</string>
+    <string name="users_filter_active">Активные</string>
+    <string name="users_fab_add">Добавить</string>
+    <string name="users_add_card">Добавить пользователя</string>
+    <string name="users_btn_block">Заблокировать</string>
+    <string name="users_btn_unblock">Разблокировать</string>
+    <string name="users_status_active">Активен</string>
+    <string name="users_status_blocked">Заблокирован</string>
+
+    <!-- Audit screen -->
+    <string name="audit_screen_title">Журнал аудита</string>
+    <string name="audit_filter_type_hint">Тип операции</string>
+    <string name="audit_filter_user_hint">Пользователь</string>
+    <string name="audit_filter_period_label">Период: 01.05.2024 - 20.05.2024</string>
+    <string name="audit_filter_reset_btn">Сбросить</string>
+    <string name="audit_status_success">Успех</string>
+    <string name="audit_status_error">Ошибка</string>
+    <string name="audit_details_title">Детали записи</string>
+    <string name="audit_details_ip">IP-адрес</string>
+    <string name="audit_details_device">Устройство</string>
+    <string name="audit_details_result">Результат</string>
+    <string name="audit_details_comment">Комментарий</string>
+
+    <!-- Forecast screen -->
+    <string name="forecast_title">Прогноз</string>
+    <string name="forecast_role_badge">Агроном</string>
+    <string name="forecast_field_name">Поле №12</string>
+    <string name="forecast_crop_label">Культура:</string>
+    <string name="forecast_crop_value">Кукуруза</string>
+    <string name="forecast_calc_date">Дата расчёта: 12.05.2026</string>
+    <string name="forecast_field_meta">56 га • Воронежская обл.</string>
+    <string name="forecast_predicted_title">Прогнозируемая урожайность</string>
+    <string name="forecast_predicted_value">8,4</string>
+    <string name="forecast_predicted_unit">т/га</string>
+    <string name="forecast_delta">+14% к прошлому сезону</string>
+    <string name="forecast_chart_title">Динамика прогноза</string>
+    <string name="forecast_chart_unit">т/га</string>
+    <string name="forecast_factors_title">Ключевые факторы</string>
+    <string name="forecast_factor_moisture">Благоприятная влажность почвы</string>
+    <string name="forecast_factor_temp">Температура в норме</string>
+    <string name="forecast_factor_rain">Риск осадков низкий</string>
+    <string name="forecast_factor_feed">Срок подкормки — через 2 дня</string>
+    <string name="forecast_reco_title">Рекомендация</string>
+    <string name="forecast_reco_body">Сохранить текущий режим полива и внести подкормку 14.05</string>
+
+    <!-- Fields screen -->
+    <string name="fields_screen_title">Мои поля</string>
+    <string name="fields_empty">Поля не найдены</string>
+    <string name="fields_load_error">Не удалось загрузить поля</string>
+    <string name="fields_crop_none">Культура не назначена</string>
+    <string name="fields_area_format">%1$.1f га</string>
+
+    <!-- Forecast networking -->
+    <string name="forecast_loading">Расчёт прогноза…</string>
+    <string name="forecast_load_error">Не удалось получить прогноз. Проверьте подключение.</string>
+    <string name="forecast_missing_data">Недостаточно данных для прогноза: %1$s</string>
+    <string name="forecast_delta_value">%1$d%% к прошлому сезону</string>
+    <string name="forecast_calc_date_format">Дата расчёта: %1$s</string>
+    <string name="login_error_network">Не удалось войти. Проверьте логин, пароль и подключение.</string>
+
+    <!-- Admin networking -->
+    <string name="users_load_error">Не удалось загрузить пользователей</string>
+    <string name="users_create_error">Не удалось создать пользователя</string>
+    <string name="users_create_duplicate">Пользователь с таким логином уже существует</string>
+    <string name="users_action_error">Не удалось выполнить действие</string>
+    <string name="audit_load_error">Не удалось загрузить журнал аудита</string>
+    <string name="create_user_login_hint">Логин</string>
+
+    <!-- Observations screen -->
+    <string name="observations_screen_title">Наблюдения</string>
+    <string name="observations_form_title">Новое наблюдение</string>
+    <string name="observations_growth_stage_hint">Фаза роста *</string>
+    <string name="observations_plant_height_hint">Высота растений, см</string>
+    <string name="observations_leaf_hint">Состояние листвы</string>
+    <string name="observations_soil_hint">Состояние почвы</string>
+    <string name="observations_notes_hint">Заметки</string>
+    <string name="observations_save">Сохранить наблюдение</string>
+    <string name="observations_history_title">История наблюдений</string>
+    <string name="observations_empty">Наблюдений по полю пока нет</string>
+    <string name="observations_saved">Наблюдение сохранено</string>
+    <string name="observations_save_error">Не удалось сохранить наблюдение</string>
+    <string name="observations_load_error">Не удалось загрузить наблюдения</string>
+
+    <!-- Reports screen -->
+    <string name="reports_screen_title">Отчёты</string>
+    <string name="reports_empty">Отчётов пока нет</string>
+    <string name="reports_load_error">Не удалось загрузить отчёты</string>
+    <string name="reports_export_excel">Выгрузить в Excel</string>
+    <string name="reports_export_progress">Формирую Excel…</string>
+    <string name="reports_export_error">Не удалось сформировать Excel</string>
+    <string name="reports_export_open">Открыть отчёт</string>
+    <string name="forecast_generate_report">Сформировать отчёт</string>
+    <string name="forecast_report_created">Отчёт сформирован</string>
+    <string name="forecast_report_error">Не удалось сформировать отчёт</string>
+
+    <!-- Crops screen -->
+    <string name="crops_screen_title">Культуры</string>
+    <string name="crops_section_button">Справочник культур</string>
+    <string name="crops_empty">Культур пока нет</string>
+    <string name="crops_load_error">Не удалось загрузить культуры</string>
+    <string name="crops_save_error">Не удалось сохранить культуру</string>
+    <string name="crops_delete_error">Не удалось удалить культуру</string>
+    <string name="crops_deleted">Культура удалена</string>
+    <string name="crops_add_title">Новая культура</string>
+    <string name="crops_edit_title">Изменить культуру</string>
+    <string name="crop_name_hint">Название *</string>
+    <string name="crop_variety_hint">Сорт</string>
+    <string name="crop_season_hint">Сезонность</string>
+    <string name="crop_logo_hint">Логотип</string>
+    <string name="crops_fab_add">Добавить</string>
+    <string name="crops_add_card">Добавить культуру</string>
+    <string name="crop_delete">Удалить</string>
+    <string name="crop_save">Сохранить</string>
+    <string name="crop_cancel">Отмена</string>
+
+    <!-- Fields CRUD -->
+    <string name="fields_fab_add">Добавить</string>
+    <string name="fields_add_card">Добавить поле</string>
+    <string name="nav_toggle">Свернуть или развернуть панель</string>
+    <string name="fields_add_title">Новое поле</string>
+    <string name="fields_edit_title">Изменить поле</string>
+    <string name="field_name_hint">Название *</string>
+    <string name="field_location_hint">Расположение (район/область)</string>
+    <string name="field_area_hint">Площадь, га *</string>
+    <string name="field_soil_hint">Тип почвы</string>
+    <string name="field_crop_hint">Культура</string>
+    <string name="field_nutrition_section">Питание и структура посевов</string>
+    <string name="field_npk_hint">NPK доступный (напр. 115/145/175)</string>
+    <string name="field_density_hint">Густота, тыс/га</string>
+    <string name="field_leaf_hint">Листовая поверхность</string>
+
+    <!-- Детальный экран поля -->
+    <string name="fd_crop">Культура</string>
+    <string name="fd_area">Площадь</string>
+    <string name="fd_location">Расположение</string>
+    <string name="fd_stage">Стадия</string>
+    <string name="fd_forecast">Прогноз</string>
+    <string name="fd_state_good">Состояние хорошее</string>
+    <string name="fd_forecast_title">Прогноз урожайности</string>
+    <string name="fd_expected_yield">Ожидаемая урожайность</string>
+    <string name="fd_limits_title">Ограничивающие факторы урожайности</string>
+    <string name="fd_limit_far">По ФАР</string>
+    <string name="fd_limit_water">По влаге</string>
+    <string name="fd_limit_nutrient">По питанию</string>
+    <string name="fd_weather_title">Погода и климат</string>
+    <string name="fd_far">ФАР</string>
+    <string name="fd_far_eff">КПД ФАР</string>
+    <string name="fd_sum_temp">Σt &gt; 10°C</string>
+    <string name="fd_precip">Осадки (за 7 дней)</string>
+    <string name="fd_bioclimate">Биоклиматический потенциал</string>
+    <string name="fd_soil_title">Почва и водный режим</string>
+    <string name="fd_moisture_reserve">Запас продуктивной влаги</string>
+    <string name="fd_water_use">Коэффициент водопотребления</string>
+    <string name="fd_ph">pH почвы</string>
+    <string name="fd_nutrition_title">Питание и структура посевов</string>
+    <string name="fd_npk">NPK (доступный)</string>
+    <string name="fd_density">Густота стояния</string>
+    <string name="fd_leaf_area">Листовая поверхность / ФП</string>
+    <string name="fd_history_title">Историческая динамика</string>
+    <string name="fd_operations_title">Недавние агрооперации</string>
+    <string name="fd_operations_empty">Агрооперации пока не внесены</string>
+    <string name="fd_open_forecast">Рассчитать прогноз</string>
+    <string name="field_lat_hint">Широта</string>
+    <string name="field_lon_hint">Долгота</string>
+    <string name="fields_save_error">Не удалось сохранить поле</string>
+    <string name="fields_delete_error">Не удалось удалить поле</string>
+    <string name="fields_deleted">Поле удалено</string>
+
+    <!-- Agro operations screen -->
+    <string name="agro_screen_title">Агроданные</string>
+    <string name="observations_agro_button">Агроданные</string>
+    <string name="agro_form_title">Новое мероприятие</string>
+    <string name="agro_type_hint">Тип мероприятия *</string>
+    <string name="agro_product_hint">Препарат / удобрение</string>
+    <string name="agro_dose_hint">Доза</string>
+    <string name="agro_dose_unit_hint">Ед.</string>
+    <string name="agro_method_hint">Способ внесения</string>
+    <string name="agro_notes_hint">Заметки</string>
+    <string name="agro_save">Сохранить мероприятие</string>
+    <string name="agro_history_title">История мероприятий</string>
+    <string name="agro_empty">Мероприятий по полю пока нет</string>
+    <string name="agro_saved">Мероприятие сохранено</string>
+    <string name="agro_save_error">Не удалось сохранить мероприятие</string>
+    <string name="agro_load_error">Не удалось загрузить мероприятия</string>
+    <string name="agro_no_assignment">Для поля и культуры нет привязки сезона — мероприятие не сохранено</string>
+
+    <!-- Create user dialog -->
+    <string name="create_user_dialog_title">Создать учётную запись</string>
+    <string name="create_user_email_hint">Email</string>
+    <string name="create_user_name_hint">Имя пользователя</string>
+    <string name="create_user_role_hint">Роль</string>
+    <string name="create_user_password_field_hint">Пароль</string>
+    <string name="create_user_password_support">Минимум 8 символов</string>
+    <string name="create_user_btn_cancel">Отмена</string>
+    <string name="create_user_btn_save">Сохранить</string>
 </resources>

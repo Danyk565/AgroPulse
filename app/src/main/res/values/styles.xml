@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AgroPulseTextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/input_fill</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="boxStrokeColor">@color/forest_700</item>
+        <item name="hintTextColor">@color/text_muted</item>
+    </style>
+
+    <style name="AgroPulsePrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/green_light</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="android:textColor">@color/surface_light</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">54dp</item>
+    </style>
+
+    <style name="AgroPulseSecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/forest_700</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="android:textColor">@color/forest_700</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="AgroPulseSectionTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="AgroPulseNavItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:textColor">@color/surface_light</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="AgroPulseSidebarButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">#245F31</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textColor">@color/surface_light</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="AgroPulseWeatherBarSmall">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:layout_marginEnd">13dp</item>
+        <item name="android:background">@drawable/bg_weather_bar</item>
+    </style>
+
+    <style name="AgroPulseWeatherBarMedium">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">54dp</item>
+        <item name="android:layout_marginEnd">13dp</item>
+        <item name="android:background">@drawable/bg_weather_bar</item>
+    </style>
+
+    <style name="AgroPulseWeatherBarLarge">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">66dp</item>
+        <item name="android:layout_marginEnd">13dp</item>
+        <item name="android:background">@drawable/bg_weather_bar</item>
+    </style>
+</resources>

@@ -13,3 +13,15 @@
 .externalNativeBuild
 .cxx
 local.properties
+backend/build/
+backend/.gradle/
+backend/target/
+ml/.venv/
+ml/venv/
+ml/__pycache__/
+ml/**/*.pyc
+ml/artifacts/*.pkl
+ml/artifacts/*.joblib
+*.log
+.env
+.env.*

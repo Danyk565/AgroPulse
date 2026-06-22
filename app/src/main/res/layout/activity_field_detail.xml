@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sand_100">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:fitsSystemWindows="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/forest_800"
+        app:elevation="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="4dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/fields_screen_title"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_fd_back"
+                android:tint="@color/surface_light" />
+
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fields_screen_title"
+                android:textColor="@color/surface_light"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/btnEditField"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/fields_edit_title"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_fd_edit"
+                android:tint="@color/surface_light" />
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="96dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ===== Header card ===== -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/surface_light"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:strokeColor="@color/panel_stroke"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            app:cardBackgroundColor="@color/white"
+                            app:cardCornerRadius="32dp"
+                            app:cardElevation="0dp"
+                            app:strokeWidth="0dp">
+
+                            <ImageView
+                                android:id="@+id/imageFieldLogo"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:contentDescription="@null"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/ic_forecast_corn" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:id="@+id/textFieldName"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="14dp"
+                            android:layout_weight="1"
+                            android:text="@string/forecast_field_name"
+                            android:textColor="@color/text_primary"
+                            android:textSize="22sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+                        <LinearLayout style="@style/FdMiniStat">
+                            <ImageView style="@style/FdMiniIcon" android:src="@drawable/ic_fd_crop" />
+                            <LinearLayout style="@style/FdMiniText">
+                                <TextView style="@style/FdMiniLabel" android:text="@string/fd_crop" />
+                                <TextView android:id="@+id/textCrop" style="@style/FdMiniValue" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/FdMiniStat">
+                            <ImageView style="@style/FdMiniIcon" android:src="@drawable/ic_fd_area" />
+                            <LinearLayout style="@style/FdMiniText">
+                                <TextView style="@style/FdMiniLabel" android:text="@string/fd_area" />
+                                <TextView android:id="@+id/textArea" style="@style/FdMiniValue" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/FdMiniStat">
+                            <ImageView style="@style/FdMiniIcon" android:src="@drawable/ic_fd_location" />
+                            <LinearLayout style="@style/FdMiniText">
+                                <TextView style="@style/FdMiniLabel" android:text="@string/fd_location" />
+                                <TextView android:id="@+id/textLocation" style="@style/FdMiniValue" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="12dp"
+                        android:background="@color/panel_stroke" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:baselineAligned="false"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <LinearLayout style="@style/FdMiniStat">
+                            <ImageView style="@style/FdMiniIcon" android:src="@drawable/ic_fd_stage" />
+                            <LinearLayout style="@style/FdMiniText">
+                                <TextView style="@style/FdMiniLabel" android:text="@string/fd_stage" />
+                                <TextView android:id="@+id/textStage" style="@style/FdMiniValue" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/FdMiniStat">
+                            <ImageView style="@style/FdMiniIcon" android:src="@drawable/ic_fd_forecast" />
+                            <LinearLayout style="@style/FdMiniText">
+                                <TextView style="@style/FdMiniLabel" android:text="@string/fd_forecast" />
+                                <TextView android:id="@+id/textForecastHead" style="@style/FdMiniValue" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_chip_green_soft"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="8dp">
+
+                            <ImageView style="@style/FdMiniIcon" android:src="@drawable/ic_fd_state" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:text="@string/fd_state_good"
+                                android:textColor="@color/forest_700"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== Forecast + limiting factors ===== -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/FdCard"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/fd_forecast_title"
+                                android:textColor="@color/text_primary"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:baselineAligned="false"
+                                android:gravity="bottom"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:id="@+id/textYield"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="—"
+                                    android:textColor="@color/forest_700"
+                                    android:textSize="40sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/textYieldUnit"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="6dp"
+                                    android:layout_marginBottom="8dp"
+                                    android:text="@string/forecast_predicted_unit"
+                                    android:textColor="@color/forest_700"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/fd_expected_yield"
+                                android:textColor="@color/text_muted"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.4"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="8dp"
+                                android:text="@string/fd_limits_title"
+                                android:textColor="@color/text_primary"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:baselineAligned="false"
+                                android:orientation="horizontal">
+
+                                <LinearLayout style="@style/FdLimit">
+                                    <ImageView style="@style/FdLimitIcon" android:src="@drawable/ic_fd_far" />
+                                    <TextView style="@style/FdLimitLabel" android:text="@string/fd_limit_far" />
+                                    <TextView android:id="@+id/textLimFar" style="@style/FdLimitValue" />
+                                </LinearLayout>
+
+                                <LinearLayout style="@style/FdLimit">
+                                    <ImageView style="@style/FdLimitIcon" android:src="@drawable/ic_fd_irrigation" />
+                                    <TextView style="@style/FdLimitLabel" android:text="@string/fd_limit_water" />
+                                    <TextView android:id="@+id/textLimWater" style="@style/FdLimitValue" />
+                                </LinearLayout>
+
+                                <LinearLayout style="@style/FdLimit">
+                                    <ImageView style="@style/FdLimitIcon" android:src="@drawable/ic_fd_bioclimate" />
+                                    <TextView style="@style/FdLimitLabel" android:text="@string/fd_limit_nutrient" />
+                                    <TextView android:id="@+id/textLimNutr" style="@style/FdLimitValue" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenForecast"
+                style="@style/AgroPulsePrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:text="@string/fd_open_forecast" />
+
+            <!-- ===== Погода и климат ===== -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/FdCard"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout style="@style/FdCardBody">
+
+                    <TextView style="@style/FdSectionTitle" android:text="@string/fd_weather_title" />
+
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_far" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_far" />
+                        <TextView android:id="@+id/textFar" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_far_eff" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_far_eff" />
+                        <TextView android:id="@+id/textFarEff" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_temp" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_sum_temp" />
+                        <TextView android:id="@+id/textSumTemp" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_precip" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_precip" />
+                        <TextView android:id="@+id/textPrecip" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_bioclimate" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_bioclimate" />
+                        <TextView android:id="@+id/textBioclimate" style="@style/FdRowValue" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== Почва и водный режим ===== -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/FdCard"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout style="@style/FdCardBody">
+                    <TextView style="@style/FdSectionTitle" android:text="@string/fd_soil_title" />
+
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_moisture" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_moisture_reserve" />
+                        <TextView android:id="@+id/textMoistureReserve" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_water_use" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_water_use" />
+                        <TextView android:id="@+id/textWaterUse" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_ph" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_ph" />
+                        <TextView android:id="@+id/textPh" style="@style/FdRowValue" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== Питание и структура посевов ===== -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/FdCard"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout style="@style/FdCardBody">
+                    <TextView style="@style/FdSectionTitle" android:text="@string/fd_nutrition_title" />
+
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_npk" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_npk" />
+                        <TextView android:id="@+id/textNpk" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_density" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_density" />
+                        <TextView android:id="@+id/textDensity" style="@style/FdRowValue" />
+                    </LinearLayout>
+                    <LinearLayout style="@style/FdRow">
+                        <ImageView style="@style/FdRowIcon" android:src="@drawable/ic_fd_leaf_area" />
+                        <TextView style="@style/FdRowLabel" android:text="@string/fd_leaf_area" />
+                        <TextView android:id="@+id/textLeafArea" style="@style/FdRowValue" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== Историческая динамика ===== -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/FdCard"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout style="@style/FdCardBody">
+                    <TextView style="@style/FdSectionTitle" android:text="@string/fd_history_title" />
+
+                    <com.example.agropulse.feature.forecasts.ForecastTrendChartView
+                        android:id="@+id/chartHistory"
+                        android:layout_width="match_parent"
+                        android:layout_height="190dp"
+                        android:layout_marginTop="8dp" />
+
+                    <LinearLayout
+                        android:id="@+id/containerHistory"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== Недавние агрооперации ===== -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/FdCard"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout style="@style/FdCardBody">
+                    <TextView style="@style/FdSectionTitle" android:text="@string/fd_operations_title" />
+
+                    <LinearLayout
+                        android:id="@+id/containerOperations"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:orientation="vertical" />
+
+                    <TextView
+                        android:id="@+id/textOperationsEmpty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/fd_operations_empty"
+                        android:textColor="@color/text_muted"
+                        android:textSize="13sp"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/surface_light"
+        app:itemIconTint="@color/nav_item_color"
+        app:itemTextColor="@color/nav_item_color"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/nav_bottom_agronomist" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

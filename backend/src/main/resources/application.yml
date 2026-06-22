@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: agropulse-backend
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:agropulse}
+    username: ${POSTGRES_USER:agropulse}
+    password: ${POSTGRES_PASSWORD:agropulse}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
+
+agropulse:
+  security:
+    jwt-secret: ${AGROPULSE_JWT_SECRET:change-me}
+  forecast:
+    model-path: ${AGROPULSE_MODEL_PATH:ml/artifacts/demo-model.joblib}
+  openweather:
+    api-key: ${OPENWEATHER_API_KEY:}
+    base-url: ${OPENWEATHER_BASE_URL:https://api.openweathermap.org/data/2.5/weather}
+    # Регион по умолчанию (Курская обл.), если у поля нет координат
+    default-lat: ${OPENWEATHER_DEFAULT_LAT:51.7373}
+    default-lon: ${OPENWEATHER_DEFAULT_LON:36.1873}
+    # Обновление погоды 2 раза в день (06:00 и 18:00)
+    cron: ${OPENWEATHER_CRON:0 0 6,18 * * *}
